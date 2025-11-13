@@ -1,0 +1,19 @@
+{
+  "name": "cyberpunk-club",
+  "version": "1.0.0",
+  "description": "A dynamic cyberpunk-themed web app with glitch animation ⚡",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
